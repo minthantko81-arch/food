@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="FoodWise helps people reduce food waste, save money and share extra food.">
+  <title>FoodWise | Waste Less, Live Better</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="FoodWise home"><span class="brand-mark">♧</span> FoodWise</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav id="mainNav">
+      <a href="#about">About</a><a href="#recipes">Recipes</a><a href="#tips">Food Tips</a>
+      <a href="#sharing">Food Sharing</a><a href="#calculator" class="nav-cta">Waste Calculator</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">SMALL CHOICES. BIG IMPACT.</p>
+        <h1>Waste less food.<br><span>Live more wisely.</span></h1>
+        <p class="hero-copy">Make the most of what you buy. Discover easy leftover recipes, learn smarter storage habits and help good food reach people who need it.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#recipes">Explore recipes <span>→</span></a>
+          <a class="button button-ghost" href="#calculator">Calculate my waste</a>
+        </div>
+        <div class="hero-note"><span class="dot"></span> A student project supporting a more sustainable future</div>
+      </div>
+      <div class="hero-art" aria-label="Illustration of fresh vegetables">
+        <div class="art-circle circle-one"></div><div class="art-circle circle-two"></div>
+        <div class="produce-card"><div class="produce-emoji">🥑</div><div class="produce-caption">Use what you have<br><b>Love every bite.</b></div></div>
+        <div class="floating f1">🥕</div><div class="floating f2">🍅</div><div class="floating f3">🥬</div>
+        <div class="mini-label">GOOD FOOD<br>DESERVES A CHANCE</div>
+      </div>
+    </section>
+
+    <section class="impact-strip" aria-label="FoodWise goals">
+      <div><strong>01</strong><span>Plan smarter</span></div><div><strong>02</strong><span>Store better</span></div>
+      <div><strong>03</strong><span>Cook creatively</span></div><div><strong>04</strong><span>Share more</span></div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="section-heading">
+        <p class="eyebrow">WHY FOODWISE?</p><h2>Good food should never<br><span>go to waste.</span></h2>
+      </div>
+      <div class="about-grid">
+        <p class="lead">Food waste happens in everyday life: buying too much, forgetting ingredients in the fridge or throwing away leftovers. FoodWise turns awareness into simple actions anyone can try.</p>
+        <div class="goal-card"><span class="goal-icon">🌍</span><div><b>Our main goal</b><p>Support responsible consumption by helping people make thoughtful choices about food.</p></div></div>
+        <div class="sdg-card"><div class="sdg-number">12</div><div><b>SDG 12</b><p>Responsible Consumption and Production</p><small>MAIN PROJECT GOAL</small></div></div>
+        <div class="sdg-card sdg-two"><div class="sdg-number">2</div><div><b>SDG 2</b><p>Zero Hunger</p><small>SUPPORTING GOAL</small></div></div>
+      </div>
+    </section>
+
+    <section class="section recipes-section" id="recipes">
+      <div class="section-top"><div><p class="eyebrow">MAKE SOMETHING DELICIOUS</p><h2>Leftover recipe finder</h2><p class="section-intro">Choose an ingredient you already have and find an easy idea.</p></div>
+        <div class="search-wrap"><label for="recipeSearch">Search ingredients</label><input id="recipeSearch" type="search" placeholder="Try rice, egg, tomato..."></div>
+      </div>
+      <div class="filter-row" id="recipeFilters">
+        <button class="filter active" data-filter="all">All ideas</button><button class="filter" data-filter="rice">Rice</button><button class="filter" data-filter="egg">Egg</button><button class="filter" data-filter="vegetable">Vegetables</button>
+      </div>
+      <div class="recipe-grid" id="recipeGrid">
+        <article class="recipe-card" data-tags="rice egg vegetable" data-search="fried rice rice egg carrot peas spring onion">
+          <div class="recipe-visual recipe-rice">🍚<span>15 MIN</span></div><div class="recipe-body"><p class="card-kicker">EASY • LUNCH</p><h3>Fridge-clearing fried rice</h3><p>Use cold rice and any vegetables left in your fridge.</p><button class="text-button recipe-detail" data-recipe="fried">View simple steps →</button></div>
+        </article>
+        <article class="recipe-card" data-tags="egg vegetable" data-search="egg omelette spinach tomato onion cheese">
+          <div class="recipe-visual recipe-egg">🍳<span>10 MIN</span></div><div class="recipe-body"><p class="card-kicker">EASY • BREAKFAST</p><h3>Any-vegetable omelette</h3><p>A quick way to use small amounts of leftover vegetables.</p><button class="text-button recipe-detail" data-recipe="omelette">View simple steps →</button></div>
+        </article>
+        <article class="recipe-card" data-tags="vegetable" data-search="vegetable soup carrot potato cabbage onion broth">
+          <div class="recipe-visual recipe-soup">🥣<span>25 MIN</span></div><div class="recipe-body"><p class="card-kicker">EASY • DINNER</p><h3>Clean-out-the-fridge soup</h3><p>Combine suitable vegetables in a warm, simple soup.</p><button class="text-button recipe-detail" data-recipe="soup">View simple steps →</button></div>
+        </article>
+      </div>
+      <p class="empty-state" id="emptyRecipes" hidden>No recipes match that search. Try another ingredient.</p>
+    </section>
+
+    <section class="section tips-section" id="tips">
+      <div class="section-top"><div><p class="eyebrow">A FEW SMART HABITS</p><h2>Make food last longer</h2><p class="section-intro">Simple habits can help you use food before it spoils.</p></div></div>
+      <div class="tips-grid">
+        <article class="tip-card"><span>🧊</span><h3>Set up your fridge</h3><p>Keep ready-to-eat foods visible. Store raw meat separately and follow your refrigerator's temperature guidance.</p></article>
+        <article class="tip-card"><span>📅</span><h3>Plan before shopping</h3><p>Check your fridge and cupboards first. Make a list and buy only what you can use.</p></article>
+        <article class="tip-card"><span>🥡</span><h3>Save your leftovers</h3><p>Cool and refrigerate leftovers promptly in covered containers. Reheat safely and use them soon.</p></article>
+        <article class="tip-card"><span>🔎</span><h3>Understand food labels</h3><p>Learn the difference between quality dates and safety dates. When in doubt, follow local food-safety advice.</p></article>
+      </div>
+    </section>
+
+    <section class="sharing-band" id="sharing">
+      <div><p class="eyebrow">GOOD FOOD, SHARED</p><h2>Share extra food.<br>Strengthen community.</h2><p>When food is safe to share, community groups and food banks may help connect surplus food with people who need it.</p><a class="button button-light" href="#contact">See how to get involved →</a></div>
+      <div class="sharing-art"><div class="share-plate">🥗</div><div class="share-bubble">Give what<br>you can 💚</div><span>COMMUNITY<br>STARTS HERE</span></div>
+    </section>
+
+    <section class="section calculator-section" id="calculator">
+      <div class="calculator-copy"><p class="eyebrow">KNOW YOUR IMPACT</p><h2>What does food waste<br><span>cost you?</span></h2><p>Enter an estimate of the food you throw away each week. This simple calculator uses an example cost per kilogram, which you can change.</p><div class="calculator-note">This is an educational estimate, not a measured environmental footprint.</div></div>
+      <div class="calculator-card">
+        <label for="wasteAmount">Food wasted each week (kg)</label><div class="range-value"><output id="kgOutput">1.0 kg</output><span>per week</span></div>
+        <input type="range" min="0" max="10" step="0.5" value="1" id="wasteAmount">
+        <label for="costPerKg">Estimated food cost per kg (NT$)</label><input type="number" id="costPerKg" min="0" value="120">
+        <div class="result-grid"><div><small>Estimated yearly waste</small><strong id="yearKg">52 kg</strong></div><div><small>Estimated yearly cost</small><strong id="yearCost">NT$6,240</strong></div></div>
+        <p class="result-message" id="resultMessage">Reducing waste a little each week can add up.</p>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div><p class="eyebrow">TAKE THE FIRST STEP</p><h2>Start with one small change.</h2><p>Plan one meal, use one leftover ingredient or share one useful tip with a friend.</p></div>
+      <a class="button button-primary" href="#home">Back to top ↑</a>
+    </section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#home"><span class="brand-mark">♧</span> FoodWise</a><p>Student project • Supporting SDG 12 and SDG 2</p><p class="footer-small">Educational demo website. Food-sharing listings and calculator results are examples, not live services.</p><span>© <span id="year"></span> FoodWise</span></footer>
+
+  <dialog id="recipeDialog" class="recipe-dialog"><button class="dialog-close" id="closeDialog" aria-label="Close">×</button><p class="eyebrow">QUICK RECIPE</p><h2 id="dialogTitle">Recipe</h2><div id="dialogContent"></div></dialog>
+  <script src="script.js"></script>
+</body>
+</html>
